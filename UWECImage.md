@@ -1,0 +1,1 @@
+The [[UWECImage]] class was provided by the professor for the assignment; however, I have made modiﬁcations to it.
