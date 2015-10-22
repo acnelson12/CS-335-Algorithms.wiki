@@ -12,7 +12,7 @@ The following options are accepted:
     As is conventional, this displays helpful information on how to pass arguments to the program.
 * `-o <file>`
 
-    This tells the program to write the modified image to a ﬁle.  No ﬁle will be written if this option is left out.
+    This tells the program to write the modified image to a ﬁle.  No ﬁle will be written if this option is omitted.
 * `-s <width> <height>`
 
     This is like `-dim`, only instead of specifying the new dimensions of the image, the amount to remove from the image is speciﬁed.  Again, if no `-dim` or `-s` options are specified, the program will shrink both dimensions of the image to 75% of the original values.
