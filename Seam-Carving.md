@@ -1,4 +1,3 @@
-_Sidebar
 The biggest problem I have found is that transparency is handled very poorly (and by “very poorly”, I mean not at all, and bad things happen because of it).  I am not sure of how to go about the resolution of this issue.  It seems that one would have to create maps of both the color gradient and the alpha gradient.  While this in itself is relatively simple, I don’t really know where to go from here.
 
 I have run the program on some line-drawing SVGs that I converted to PNGs.  When the program is run on such pictures, a bias towards seam removal from particular sides becomes very apparent.  The only way I can see to resolve this is to randomize seam selections when ties are encountered, but this could cause a drop in performance as well as (and most importantly) potentially leading to different results on different runs when given the same input.
