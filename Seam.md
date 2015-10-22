@@ -9,6 +9,7 @@ This method is required to accept a `UWECImage` argument.  It carries out a simp
 * Pause, if necessary, to give the user a chance to see the seam.
 * Remove the seam.
 * Refresh the image on the screen.
+
 ## `horizontalSeamShrink`
 This method is also required to accept a `UWECImage` argument.  It carries out a list of tasks similar to `verticalSeamShrink`:
 * Create a transposed version of the image.
