@@ -1,4 +1,4 @@
-The design of this class was inspired by the command-line tools of the unix world.  It is written to use arguments passed into `main` through the `args` parameter.
+The design of the **SeamDemo** class was inspired by the command-line tools of the unix world.  It is written to use arguments passed into `main` through the `args` parameter.
 
 The following options are accepted:
 * `-dim <width> <height>`
