@@ -1,0 +1,1 @@
+**ConvexHullFinder** is an interface specifying that the implementing class must contain a method: `public List<Point2D> computeHull( List<Point2D> points )`.
