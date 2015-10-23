@@ -1,4 +1,6 @@
-The **Seam** class handles calculation of seams and the removal of seams from images.  As mandated by the specifications, it contains the methods `verticalSeamShrink` and `horizontalSeamShrink`.
+The **Seam** class handles calculation of seams and the removal of seams from images.  As mandated by the specifications, it contains the methods `verticalSeamShrink` and `horizontalSeamShrink`.  At this point, I have only made the constructors visible because they are very trivial, and I have made `fastVSShrink` and `fastHSShrink` visible because they are not required by the specifications and give relatively little information away that has not already been given away below.
+# Program Flow
+I have outlined the flow of my program here.  For the most part, each bullet point corresponds to a method call (I used ten semi-colons in `verticalSeamShrink`, and two belong to a `for` statement).
 ## `verticalSeamShrink`
 This method is required to accept a `UWECImage` argument.  It carries out a simple list of tasks:
 * Find the energy of every pixel.
