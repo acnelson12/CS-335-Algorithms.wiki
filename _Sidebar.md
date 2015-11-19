@@ -16,3 +16,5 @@
 * [[Seam]]
 * [[SeamDemo]]
 * [[UWECImage]]
+
+**[[Graph Coloring]]**
